@@ -15,7 +15,7 @@ concurrency:
 jobs:
   e2e:
     name: E2E tests
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 40
 
     steps:
